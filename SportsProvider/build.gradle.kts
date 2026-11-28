@@ -1,4 +1,4 @@
-version = 1
+version = 2
 cloudstream {
     description = "Autorisierte Live-Sport-Streams"
     authors = listOf("Local")
