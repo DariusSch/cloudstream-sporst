@@ -18,10 +18,10 @@
         "name": "ExampleProvider"
     },
     {
-        "fileHash": "sha256-a42cdd2eaf8984e96cda398813d1328eb6d38d888dc67d8e6fa45629f93326f9",
+        "fileHash": "sha256-025be3c1a0f2f31456f1adec9d5ddac2736285c1ae72f1eb2c44c9a4ecf57769",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/DariusSch/cloudstream-sporst",
-        "fileSize": 5233,
+        "fileSize": 11663,
         "status": 3,
         "authors": [
             "Local"
