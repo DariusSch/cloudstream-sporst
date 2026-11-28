@@ -1,1 +1,8 @@
-{"name":"Live Sports","description":"Autorisierte Live-Streams","manifestVersion":1,"pluginLists":["https://raw.githubusercontent.com/Schalli966/cloudstream-sporst/builds/plugins.json"]}
+{
+  "name": "Live Sports",
+  "description": "Autorisierte Live-Streams",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/DariusSch/cloudstream-sporst/builds/plugins.json"
+  ]
+}
