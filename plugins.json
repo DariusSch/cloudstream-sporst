@@ -18,10 +18,10 @@
         "name": "ExampleProvider"
     },
     {
-        "fileHash": "sha256-c58b018a02527792a600184c1a06e7497178a3c39878f7921acaee167bde4e1f",
+        "fileHash": "sha256-a42cdd2eaf8984e96cda398813d1328eb6d38d888dc67d8e6fa45629f93326f9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/DariusSch/cloudstream-sporst",
-        "fileSize": 2267,
+        "fileSize": 5233,
         "status": 3,
         "authors": [
             "Local"
@@ -29,7 +29,7 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "SportsProvider",
         "description": "Autorisierte Live-Sport-Streams",
         "url": "https://raw.githubusercontent.com/DariusSch/cloudstream-sporst/builds/SportsProvider.cs3",
